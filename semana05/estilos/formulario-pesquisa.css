@@ -96,12 +96,12 @@ footer {
 }
 
 .coluna1 {
-    grid-template-columns: 1.5fr 1fr;
+    grid-template-columns: 2fr 1fr;
     margin: 0.5rem 0;
 }
 
 .coluna2 {
-    grid-template-columns: 1fr 2.5fr;
+    grid-template-columns: 1fr 2fr;
 }
 
 .rotulo-esquerda {
